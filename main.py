@@ -25,4 +25,4 @@ summary = df.groupby("product")["total"].sum().reset_index()
 with pd.ExcelWriter("report.xlsx") as writer:
     bad.to_excel(writer, sheet_name="Rejected", index=False)
     summary.to_excel(writer, sheet_name="Summary", index=False)
-    df.to_excel(writer, sheet_name="Raw data", index=True)
+    df.to_excel(writer, sheet_name="Clean data", index=False)
